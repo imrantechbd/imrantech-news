@@ -4,6 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Imran">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tech News · Tech Khobor">
+<meta property="og:description" content="বাংলা ও ইংরেজিতে সর্বশেষ টেক খবর">
+<meta property="og:url" content="https://imrantechbd.github.io/imrantech-news/">
 <title>Tech News · Tech Khobor</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -115,7 +119,15 @@
   article h2 { margin: 0 0 6px; font-size: 1.12rem; font-weight: 600; line-height: 1.4; }
   article h2 a { color: var(--text); text-decoration: none; }
   article h2 a:hover, article h2 a:focus-visible { text-decoration: underline; text-underline-offset: 3px; outline: none; }
-  article p { margin: 0 0 10px; color: var(--muted); font-size: 0.95rem; }
+  article p {
+    margin: 0 0 10px;
+    color: var(--muted);
+    font-size: 0.95rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
   .share {
     background: none;
     border: 0;
