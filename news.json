@@ -1,45 +1,178 @@
 [
   {
-    "title": "Congress passed a giant infrastructure bill",
-    "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-    "source": "The Verge",
-    "date": "2026-12-01T22:59:01.000Z",
-    "summary": "Demonstrators block all entrances to the office of House Democratic Leader Hakeem Jeffries, urging him to vote against the Senate-passed Bipartisan American Affordability and Jobs Act, on November 30t"
+    "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+    "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+    "source": "Ars Technica",
+    "date": "2026-12-02T16:32:33.000Z",
+    "summary": "State spent years digging through Amazon's trash to prevent pollution."
   },
   {
-    "title": "Jensen Huang’s congressional gauntlet is just getting started",
-    "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-    "source": "The Verge",
-    "date": "2026-12-01T22:53:54.000Z",
-    "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and w"
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "source": "TechCrunch",
+    "date": "2026-12-02T16:00:00.000Z",
+    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
   },
   {
-    "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+    "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+    "link": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+    "source": "The Verge",
+    "date": "2026-12-02T15:40:16.000Z",
+    "summary": "Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from Ap"
+  },
+  {
+    "title": "Epic Games brings Fortnite to Linux, but not SteamOS",
+    "link": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
+    "source": "The Verge",
+    "date": "2026-12-02T15:38:48.000Z",
+    "summary": "After releasing a preview of its new Epic Games Launcher in October, the company announced today that the Windows version of Fortnite can now be installed and played on Linux using Valve's Proton comp"
+  },
+  {
+    "title": "The tech that defined 2026, according to Verge Staff",
+    "link": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+    "source": "The Verge",
+    "date": "2026-12-02T15:30:00.000Z",
+    "summary": "The end of year has arrived, and when we look back at 2026, there's plenty to remember. As The Verge's Hayden Field says in our video, this was the year of \"actually doing something real.\" Between RAM"
+  },
+  {
+    "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+    "link": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+    "source": "TechCrunch",
+    "date": "2026-12-02T14:50:26.000Z",
+    "summary": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down."
+  },
+  {
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "source": "TechCrunch",
+    "date": "2026-12-02T14:35:00.000Z",
+    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots"
+  },
+  {
+    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "source": "The Verge",
+    "date": "2026-12-02T14:30:00.000Z",
+    "summary": "Screenshots of the new activity tracker coming to OpenAI’s Dots. OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originall"
+  },
+  {
+    "title": "Professor says West Point fired him for challenging climate science censorship",
+    "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+    "source": "Ars Technica",
+    "date": "2026-12-02T14:01:21.000Z",
+    "summary": "His lawsuit claims the academy censored climate science and violated his speech rights."
+  },
+  {
+    "title": "The Kindle Scribe will clean up your handwriting with a new update",
+    "link": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+    "source": "The Verge",
+    "date": "2026-12-02T14:00:00.000Z",
+    "summary": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal "
+  },
+  {
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "source": "TechCrunch",
+    "date": "2026-12-02T14:00:00.000Z",
+    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+  },
+  {
+    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "source": "TechCrunch",
+    "date": "2026-12-02T13:01:50.000Z",
+    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+  },
+  {
+    "title": "You can now hail a robotaxi through Uber in Las Vegas",
+    "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+    "source": "Ars Technica",
+    "date": "2026-12-02T13:00:22.000Z",
+    "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City."
+  },
+  {
+    "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
+    "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+    "source": "The Verge",
+    "date": "2026-12-02T13:00:00.000Z",
+    "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number "
+  },
+  {
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "source": "TechCrunch",
+    "date": "2026-12-02T13:00:00.000Z",
+    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+  },
+  {
+    "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+    "link": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+    "source": "TechCrunch",
+    "date": "2026-12-02T13:00:00.000Z",
+    "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes."
+  },
+  {
+    "title": "Motional goes driverless in Las Vegas",
+    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "source": "TechCrunch",
+    "date": "2026-12-02T13:00:00.000Z",
+    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
+  },
+  {
+    "title": "Lego will soon let you buy a single Smart Brick for $30",
+    "link": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
+    "source": "The Verge",
+    "date": "2026-12-02T12:44:16.000Z",
+    "summary": "The Lego Smart Brick enables lights, sounds, and motion controls. | Photo by Sean Hollister / The Verge Lego is fixing a longstanding complaint about its Smart Play sets by announcing it will soon be "
+  },
+  {
+    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+    "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "source": "The Verge",
+    "date": "2026-12-02T12:27:57.000Z",
+    "summary": "Favorite sources will be marked with a blue tick badge in Google’s AI Mode and AI Overviews results. | Image: Google Google is rolling out Search updates that aim to surface more of your preferred web"
+  },
+  {
+    "title": "Do adults need a measles booster vaccine? It's complicated.",
+    "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+    "source": "Ars Technica",
+    "date": "2026-12-02T12:00:02.000Z",
+    "summary": "The quick guide for protecting yourself against measles now that it's back"
+  },
+  {
+    "title": "Will Congress hunt Jensen Huang for sport?",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+    "source": "The Verge",
+    "date": "2026-12-02T12:00:00.000Z",
+    "summary": "I guess he’s retired the leather. | Photo: AFP via Getty Images It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jen"
+  },
+  {
+    "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+    "link": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+    "source": "The Verge",
+    "date": "2026-12-02T10:00:00.000Z",
+    "summary": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels. Adding pixel"
+  },
+  {
+    "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+    "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+    "source": "TechCrunch",
+    "date": "2026-12-02T07:00:00.000Z",
+    "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet."
+  },
+  {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "source": "TechCrunch",
+    "date": "2026-12-01T23:45:58.000Z",
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+  },
+  {
+    "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
     "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
     "source": "Ars Technica",
     "date": "2026-12-01T22:51:08.000Z",
     "summary": "The FAA head flagged a tech issue without committing to a better process."
-  },
-  {
-    "title": "Itch.io announces indie game festival after Steam cancellation",
-    "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-    "source": "The Verge",
-    "date": "2026-12-01T22:30:58.000Z",
-    "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. St"
-  },
-  {
-    "title": "Google will allow you to opt out of AI training without losing your search history",
-    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-    "source": "The Verge",
-    "date": "2026-12-01T22:15:33.000Z",
-    "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a po"
-  },
-  {
-    "title": "Best Buy is selling physical movies in stores again",
-    "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-    "source": "The Verge",
-    "date": "2026-12-01T21:33:49.000Z",
-    "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy "
   },
   {
     "title": "German company sets its sights on super heavy rocket after historic launch",
@@ -56,46 +189,11 @@
     "summary": "Xerox is making new QR code stickers for the affected devices in the UK."
   },
   {
-    "title": "Anthropic seemed poised to end privacy — then its research dropped",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-    "source": "The Verge",
-    "date": "2026-12-01T21:07:43.000Z",
-    "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an in"
-  },
-  {
     "title": "Making cement in seconds just needs a really big microwave",
     "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
     "source": "Ars Technica",
     "date": "2026-12-01T21:01:18.000Z",
     "summary": "Approach can also recycle material from ground-up concrete."
-  },
-  {
-    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-    "source": "The Verge",
-    "date": "2026-12-01T20:45:10.000Z",
-    "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlinin"
-  },
-  {
-    "title": "Meta is launching a new app to help you find local events",
-    "link": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-    "source": "The Verge",
-    "date": "2026-12-01T20:18:03.000Z",
-    "summary": "Screenshots of Meta’s IRL app from its App Store listing. | Image: Meta Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that a"
-  },
-  {
-    "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-    "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-    "source": "The Verge",
-    "date": "2026-12-01T19:39:34.000Z",
-    "summary": "There are a variety of games on sale after Cyber Monday, including Star Wars Galactic Racer. | Image: Secret Mode Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals w"
-  },
-  {
-    "title": "Wrapped 2026: the annual app recaps are back again",
-    "link": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
-    "source": "The Verge",
-    "date": "2026-12-01T19:17:51.000Z",
-    "summary": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Tho"
   },
   {
     "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -110,33 +208,5 @@
     "source": "Ars Technica",
     "date": "2026-12-01T19:00:41.000Z",
     "summary": "New features are rolling out on Android starting today."
-  },
-  {
-    "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-    "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-    "source": "Ars Technica",
-    "date": "2026-12-01T18:40:54.000Z",
-    "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia."
-  },
-  {
-    "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-    "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
-    "source": "Ars Technica",
-    "date": "2026-12-01T18:30:04.000Z",
-    "summary": "Best Buy said it would stop selling physical movie discs in 2024."
-  },
-  {
-    "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
-    "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
-    "source": "Ars Technica",
-    "date": "2026-12-01T18:07:21.000Z",
-    "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\""
-  },
-  {
-    "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
-    "link": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
-    "source": "Ars Technica",
-    "date": "2026-12-01T17:32:56.000Z",
-    "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views."
   }
 ]
