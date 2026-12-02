@@ -21,6 +21,8 @@
     --rule: #242e44;
     --accent: #ffb547;
     --accent-ink: #0c1220;
+    --wa: #25d366;
+    --fb: #1877f2;
   }
   @media (prefers-color-scheme: light) {
     :root {
@@ -128,6 +130,9 @@
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
+
+  /* Share buttons */
+  .share-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
   .share {
     background: none;
     border: 0;
@@ -139,6 +144,14 @@
     text-decoration: underline;
     text-underline-offset: 3px;
   }
+  .share-link {
+    font-size: 0.85rem;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .share-link.wa { color: var(--wa); }
+  .share-link.fb { color: var(--fb); }
+  .share-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
   /* Featured story */
   .featured h2 { font-family: "Noto Serif Bengali", Georgia, serif; font-size: 1.55rem; line-height: 1.3; margin-bottom: 10px; }
@@ -208,8 +221,10 @@
       empty: "কোনো খবর পাওয়া যায়নি।",
       loading: "লোড হচ্ছে...",
       error: "খবর লোড করা যায়নি। পরে আবার চেষ্টা করুন।",
-      share: "শেয়ার করুন",
+      share: "কপি করুন",
       copied: "লিংক কপি হয়েছে",
+      whatsapp: "WhatsApp",
+      facebook: "Facebook",
       more: "আরও দেখুন",
       foot: "প্রতিটি খবরের জন্য মূল সোর্সের লিংক দেওয়া আছে। পুরো লেখা এখানে কপি করা হয় না।",
       credit: "তৈরি করেছেন: Imran · Created by Imran",
@@ -224,8 +239,10 @@
       empty: "No news found.",
       loading: "Loading...",
       error: "Could not load news. Please try again later.",
-      share: "Share",
+      share: "Copy link",
       copied: "Link copied",
+      whatsapp: "WhatsApp",
+      facebook: "Facebook",
       more: "Load more",
       foot: "Each story links to its original source. Full articles are not copied here.",
       credit: "Created by Imran · তৈরি করেছেন: Imran",
@@ -234,6 +251,7 @@
   };
 
   const PAGE_SIZE = 10;
+  const REFRESH_MS = 15 * 60 * 1000; // 15 minute por notun khobor check hobe
   let visibleCount = PAGE_SIZE;
   let lang = localStorage.getItem("lang") || "bn";
   let items = [];
@@ -290,25 +308,31 @@
     }
   }
 
-  function makeShare(it) {
+  function makeCopyButton(it) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "share";
     btn.textContent = T[lang].share;
     btn.addEventListener("click", async () => {
       try {
-        if (navigator.share) {
-          await navigator.share({ title: it.title, url: it.link });
-        } else {
-          await navigator.clipboard.writeText(it.link);
-          btn.textContent = T[lang].copied;
-          setTimeout(() => (btn.textContent = T[lang].share), 1600);
-        }
+        await navigator.clipboard.writeText(it.link);
+        btn.textContent = T[lang].copied;
+        setTimeout(() => (btn.textContent = T[lang].share), 1600);
       } catch (e) {
-        /* user cancelled */
+        /* clipboard blocked */
       }
     });
     return btn;
+  }
+
+  function makeShareLink(label, href, cls) {
+    const a = document.createElement("a");
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.className = "share-link " + cls;
+    a.textContent = label;
+    return a;
   }
 
   function render() {
@@ -379,7 +403,17 @@
           p.textContent = it.summary;
           art.appendChild(p);
         }
-        art.appendChild(makeShare(it));
+
+        const row = document.createElement("div");
+        row.className = "share-row";
+        const text = encodeURIComponent((it.title || "") + " " + it.link);
+        const url = encodeURIComponent(it.link);
+        row.append(
+          makeCopyButton(it),
+          makeShareLink(T[lang].whatsapp, `https://wa.me/?text=${text}`, "wa"),
+          makeShareLink(T[lang].facebook, `https://www.facebook.com/sharer/sharer.php?u=${url}`, "fb")
+        );
+        art.appendChild(row);
         section.appendChild(art);
       });
 
@@ -400,6 +434,38 @@
   }
 
   async function load() {
-    $("list").innerHTML = `<div class="status">${T[lang].loading}</div>`;
+    const firstLoad = items.length === 0;
+    if (firstLoad) $("list").innerHTML = `<div class="status">${T[lang].loading}</div>`;
     try {
-      const res = await fe
+      const res = await fetch("news.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      items = await res.json();
+      $("updated").textContent = items.length
+        ? `${T[lang].updated}: ${new Date().toLocaleString(T[lang].locale, { dateStyle: "medium", timeStyle: "short" })}`
+        : "";
+      buildChips();
+      render();
+    } catch (e) {
+      if (firstLoad) $("list").innerHTML = `<div class="status">${T[lang].error}</div>`;
+    }
+  }
+
+  document.querySelectorAll(".lang button").forEach((b) => {
+    b.addEventListener("click", () => {
+      lang = b.dataset.lang;
+      localStorage.setItem("lang", lang);
+      applyLang();
+    });
+  });
+
+  $("q").addEventListener("input", () => {
+    visibleCount = PAGE_SIZE;
+    render();
+  });
+
+  applyLang();
+  load();
+  setInterval(load, REFRESH_MS);
+</script>
+</body>
+</html>
