@@ -144,6 +144,21 @@
   .featured h2 { font-family: "Noto Serif Bengali", Georgia, serif; font-size: 1.55rem; line-height: 1.3; margin-bottom: 10px; }
   .featured p { font-size: 1.02rem; }
 
+  /* Load more */
+  .more {
+    display: block;
+    margin: 24px auto 0;
+    background: none;
+    border: 1px solid var(--rule);
+    color: var(--text);
+    padding: 10px 22px;
+    border-radius: 999px;
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.92rem;
+  }
+  .more:hover { border-color: var(--text); }
+
   .status { color: var(--muted); padding: 32px 0; text-align: center; }
 
   footer { margin-top: 40px; padding-top: 18px; border-top: 3px double var(--rule); color: var(--muted); font-size: 0.85rem; text-align: center; }
@@ -195,6 +210,7 @@
       error: "খবর লোড করা যায়নি। পরে আবার চেষ্টা করুন।",
       share: "শেয়ার করুন",
       copied: "লিংক কপি হয়েছে",
+      more: "আরও দেখুন",
       foot: "প্রতিটি খবরের জন্য মূল সোর্সের লিংক দেওয়া আছে। পুরো লেখা এখানে কপি করা হয় না।",
       credit: "তৈরি করেছেন: Imran · Created by Imran",
       locale: "bn-BD",
@@ -210,12 +226,15 @@
       error: "Could not load news. Please try again later.",
       share: "Share",
       copied: "Link copied",
+      more: "Load more",
       foot: "Each story links to its original source. Full articles are not copied here.",
       credit: "Created by Imran · তৈরি করেছেন: Imran",
       locale: "en-US",
     },
   };
 
+  const PAGE_SIZE = 10;
+  let visibleCount = PAGE_SIZE;
   let lang = localStorage.getItem("lang") || "bn";
   let items = [];
   let activeSource = "all";
@@ -263,6 +282,7 @@
       b.textContent = label;
       b.addEventListener("click", () => {
         activeSource = key;
+        visibleCount = PAGE_SIZE;
         buildChips();
         render();
       });
@@ -313,9 +333,11 @@
       return;
     }
 
+    const page = shown.slice(0, visibleCount);
+
     // Din onujayi group
     const groups = new Map();
-    for (const it of shown) {
+    for (const it of page) {
       const label = dayLabel(it.date);
       if (!groups.has(label)) groups.set(label, []);
       groups.get(label).push(it);
@@ -363,35 +385,21 @@
 
       list.appendChild(section);
     }
+
+    if (shown.length > visibleCount) {
+      const more = document.createElement("button");
+      more.type = "button";
+      more.className = "more";
+      more.textContent = T[lang].more;
+      more.addEventListener("click", () => {
+        visibleCount += PAGE_SIZE;
+        render();
+      });
+      list.appendChild(more);
+    }
   }
 
   async function load() {
     $("list").innerHTML = `<div class="status">${T[lang].loading}</div>`;
     try {
-      const res = await fetch("news.json", { cache: "no-cache" });
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      items = await res.json();
-      $("updated").textContent = items.length
-        ? `${T[lang].updated}: ${new Date().toLocaleString(T[lang].locale, { dateStyle: "medium", timeStyle: "short" })}`
-        : "";
-      buildChips();
-      render();
-    } catch (e) {
-      $("list").innerHTML = `<div class="status">${T[lang].error}</div>`;
-    }
-  }
-
-  document.querySelectorAll(".lang button").forEach((b) => {
-    b.addEventListener("click", () => {
-      lang = b.dataset.lang;
-      localStorage.setItem("lang", lang);
-      applyLang();
-    });
-  });
-  $("q").addEventListener("input", render);
-
-  applyLang();
-  load();
-</script>
-</body>
-</html>
+      const res = await fe
