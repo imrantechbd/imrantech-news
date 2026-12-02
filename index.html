@@ -226,6 +226,10 @@
       whatsapp: "WhatsApp",
       facebook: "Facebook",
       more: "আরও দেখুন",
+      justNow: "এইমাত্র",
+      minAgo: "মিনিট আগে",
+      hourAgo: "ঘণ্টা আগে",
+      dayAgo: "দিন আগে",
       foot: "প্রতিটি খবরের জন্য মূল সোর্সের লিংক দেওয়া আছে। পুরো লেখা এখানে কপি করা হয় না।",
       credit: "তৈরি করেছেন: Imran · Created by Imran",
       locale: "bn-BD",
@@ -244,6 +248,10 @@
       whatsapp: "WhatsApp",
       facebook: "Facebook",
       more: "Load more",
+      justNow: "just now",
+      minAgo: "min ago",
+      hourAgo: "h ago",
+      dayAgo: "d ago",
       foot: "Each story links to its original source. Full articles are not copied here.",
       credit: "Created by Imran · তৈরি করেছেন: Imran",
       locale: "en-US",
@@ -251,17 +259,27 @@
   };
 
   const PAGE_SIZE = 10;
-  const REFRESH_MS = 15 * 60 * 1000; // 15 minute por notun khobor check hobe
+  const REFRESH_MS = 15 * 60 * 1000;
   let visibleCount = PAGE_SIZE;
   let lang = localStorage.getItem("lang") || "bn";
   let items = [];
   let activeSource = "all";
   const $ = (id) => document.getElementById(id);
 
-  function fmtTime(value) {
+  function toLocalNum(n) {
+    return lang === "bn" ? n.toLocaleString("bn-BD") : String(n);
+  }
+
+  // "২ ঘণ্টা আগে" / "2 h ago" style
+  function relativeTime(value) {
     const d = new Date(value);
     if (isNaN(d)) return "";
-    return d.toLocaleString(T[lang].locale, { hour: "numeric", minute: "2-digit" });
+    const diffMin = Math.floor((Date.now() - d.getTime()) / 60000);
+    if (diffMin < 1) return T[lang].justNow;
+    if (diffMin < 60) return toLocalNum(diffMin) + " " + T[lang].minAgo;
+    const hours = Math.floor(diffMin / 60);
+    if (hours < 24) return toLocalNum(hours) + " " + T[lang].hourAgo;
+    return toLocalNum(Math.floor(hours / 24)) + " " + T[lang].dayAgo;
   }
 
   function dayLabel(value) {
@@ -359,7 +377,6 @@
 
     const page = shown.slice(0, visibleCount);
 
-    // Din onujayi group
     const groups = new Map();
     for (const it of page) {
       const label = dayLabel(it.date);
@@ -387,7 +404,7 @@
         const src = document.createElement("span");
         src.className = "source";
         src.textContent = it.source || "";
-        meta.append(src, "·", fmtTime(it.date));
+        meta.append(src, "·", relativeTime(it.date));
 
         const h = document.createElement("h2");
         const a = document.createElement("a");
@@ -466,6 +483,8 @@
   applyLang();
   load();
   setInterval(load, REFRESH_MS);
+  // Relative time pratiminute update hobe
+  setInterval(render, 60 * 1000);
 </script>
 </body>
 </html>
