@@ -1,7 +1,13 @@
 import Parser from "rss-parser";
 import fs from "fs";
 
-const parser = new Parser({ timeout: 15000 });
+const parser = new Parser({
+  timeout: 15000,
+  headers: {
+    "User-Agent": "Mozilla/5.0 (compatible; imrantech-news-bot/1.0)",
+    "Accept": "application/rss+xml, application/xml, text/xml, */*",
+  },
+});
 
 const FEEDS = [
   "https://www.theverge.com/rss/index.xml",
@@ -21,7 +27,9 @@ const items = [];
 for (const url of FEEDS) {
   try {
     const feed = await parser.parseURL(url);
-    for (const item of feed.items.slice(0, PER_FEED)) {
+    const selected = feed.items.slice(0, PER_FEED);
+
+    for (const item of selected) {
       if (!item.title || !item.link) continue;
       items.push({
         title: cleanText(item.title),
@@ -31,7 +39,8 @@ for (const url of FEEDS) {
         summary: cleanText(item.contentSnippet || item.content || "").slice(0, 200),
       });
     }
-    console.log(`OK: ${url} (${feed.items.length} items)`);
+
+    console.log(`OK: ${feed.title || url} -> ${selected.length} ti`);
   } catch (err) {
     console.error(`FAILED: ${url} -> ${err.message}`);
   }
