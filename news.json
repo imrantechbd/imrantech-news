@@ -1,5 +1,96 @@
 [
   {
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "source": "The Verge",
+    "date": "2026-12-21T02:03:04.000Z",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal mode"
+  },
+  {
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "source": "TechCrunch",
+    "date": "2026-12-21T01:00:00.000Z",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+  },
+  {
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "source": "TechCrunch",
+    "date": "2026-12-20T21:48:42.000Z",
+    "summary": "\"If it replaces human creativity, then there's a problem.\""
+  },
+  {
+    "title": "US Senate passes new chip export controls",
+    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "source": "TechCrunch",
+    "date": "2026-12-20T21:05:06.000Z",
+    "summary": "The House could take up the bill on Monday."
+  },
+  {
+    "title": "The underrated pleasures of an internet radio",
+    "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+    "source": "TechCrunch",
+    "date": "2026-12-20T18:34:00.000Z",
+    "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide"
+  },
+  {
+    "title": "The Verge’s 2026 holiday gift guide",
+    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "source": "The Verge",
+    "date": "2026-12-20T18:00:00.000Z",
+    "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to "
+  },
+  {
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "source": "TechCrunch",
+    "date": "2026-12-20T17:26:34.000Z",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+  },
+  {
+    "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+    "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+    "source": "TechCrunch",
+    "date": "2026-12-20T17:05:00.000Z",
+    "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
+  },
+  {
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "source": "TechCrunch",
+    "date": "2026-12-20T16:10:00.000Z",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+  },
+  {
+    "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+    "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+    "source": "The Verge",
+    "date": "2026-12-20T14:00:00.000Z",
+    "summary": "Unfortunately, only the black version of the Ace is steeply discounted right now. | Photo: Chris Welch / The Verge The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar so"
+  },
+  {
+    "title": "The US is supercharging car dependency",
+    "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+    "source": "The Verge",
+    "date": "2026-12-20T13:00:00.000Z",
+    "summary": "Image: Getty Images | Getty Images This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. Th"
+  },
+  {
+    "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+    "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+    "source": "Ars Technica",
+    "date": "2026-12-20T12:05:36.000Z",
+    "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era."
+  },
+  {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge",
+    "date": "2026-12-20T11:59:15.000Z",
+    "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the "
+  },
+  {
     "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
     "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
     "source": "Ars Technica",
@@ -35,20 +126,6 @@
     "summary": "Amazon’s latest Kindle is down to $119.99 — its lowest price to date — for a limited time. | Image: Amazon With Christmas around the corner and Black Friday behind us, you might think you’ve missed yo"
   },
   {
-    "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-    "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-    "source": "TechCrunch",
-    "date": "2026-12-19T18:00:00.000Z",
-    "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store."
-  },
-  {
-    "title": "The best gadgets to make traveling easier this holiday season",
-    "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-    "source": "TechCrunch",
-    "date": "2026-12-19T17:23:18.000Z",
-    "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient."
-  },
-  {
     "title": "The Verge’s 2026 holiday gift guide for kids",
     "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
     "source": "The Verge",
@@ -77,46 +154,11 @@
     "summary": "Finding your name in a TV’s firmware is a surprising occurrence. | Image: Rtings A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple "
   },
   {
-    "title": "Our favorite Installer things of 2026",
-    "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "source": "The Verge",
-    "date": "2026-12-19T13:00:00.000Z",
-    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installe"
-  },
-  {
     "title": "Trump aims to cement lax methane rules for oil and gas",
     "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
     "source": "Ars Technica",
     "date": "2026-12-19T12:15:32.000Z",
     "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure."
-  },
-  {
-    "title": "Cybersecurity leaders are not alright",
-    "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-    "source": "TechCrunch",
-    "date": "2026-12-19T02:45:00.000Z",
-    "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to "
-  },
-  {
-    "title": "What Colossal didn’t say about its dire wolves",
-    "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-    "source": "TechCrunch",
-    "date": "2026-12-19T01:10:18.000Z",
-    "summary": "The dire wolf story is coming apart."
-  },
-  {
-    "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-    "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-    "source": "The Verge",
-    "date": "2026-12-18T23:47:42.000Z",
-    "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile brow"
-  },
-  {
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "source": "TechCrunch",
-    "date": "2026-12-18T23:43:27.000Z",
-    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
   },
   {
     "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -126,39 +168,11 @@
     "summary": "During recycling, the carbon dioxide gets captured into a mineral."
   },
   {
-    "title": "ChatGPT’s Skydive voice control is now on Windows",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "source": "The Verge",
-    "date": "2026-12-18T23:04:08.000Z",
-    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also"
-  },
-  {
     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
     "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
     "source": "Ars Technica",
     "date": "2026-12-18T22:55:08.000Z",
     "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it."
-  },
-  {
-    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "source": "The Verge",
-    "date": "2026-12-18T22:37:33.000Z",
-    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC"
-  },
-  {
-    "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-    "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-    "source": "TechCrunch",
-    "date": "2026-12-18T22:30:13.000Z",
-    "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds."
-  },
-  {
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "source": "TechCrunch",
-    "date": "2026-12-18T22:19:44.000Z",
-    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
   },
   {
     "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -189,24 +203,10 @@
     "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow."
   },
   {
-    "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-    "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-    "source": "The Verge",
-    "date": "2026-12-18T19:01:12.000Z",
-    "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until Dece"
-  },
-  {
     "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
     "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
     "source": "Ars Technica",
     "date": "2026-12-18T18:41:54.000Z",
     "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it."
-  },
-  {
-    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-    "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-    "source": "Ars Technica",
-    "date": "2026-12-18T17:59:32.000Z",
-    "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines."
   }
 ]
