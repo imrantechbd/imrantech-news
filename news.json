@@ -1,59 +1,178 @@
 [
   {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "source": "TechCrunch",
+    "date": "2026-12-28T22:30:28.000Z",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "source": "TechCrunch",
+    "date": "2026-12-28T21:27:00.000Z",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+  },
+  {
+    "title": "Megaspeed now faces criminal charges in Singapore",
+    "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    "source": "TechCrunch",
+    "date": "2026-12-28T21:24:37.000Z",
+    "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. "
+  },
+  {
+    "title": "Trump's attempts to prop up coal aren't working",
+    "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+    "source": "Ars Technica",
+    "date": "2026-12-28T21:06:04.000Z",
+    "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding."
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "source": "TechCrunch",
+    "date": "2026-12-28T20:33:01.000Z",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+  },
+  {
+    "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+    "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+    "source": "TechCrunch",
+    "date": "2026-12-28T19:41:10.000Z",
+    "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds."
+  },
+  {
+    "title": "Scientists turned fish cells into lasers",
+    "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+    "source": "Ars Technica",
+    "date": "2026-12-28T19:35:02.000Z",
+    "summary": "No word on whether the fish were ill-tempered, before or after the lasers."
+  },
+  {
+    "title": "How Hinge is courting an AI-wary Gen Z",
+    "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+    "source": "TechCrunch",
+    "date": "2026-12-28T19:08:14.000Z",
+    "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up saf"
+  },
+  {
+    "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+    "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "source": "The Verge",
+    "date": "2026-12-28T17:16:06.000Z",
+    "summary": "The Apple Watch Series 12 is on sale in multiple colors and sizes. | Image: The Verge If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for cons"
+  },
+  {
+    "title": "Why zombie-ant corpses linger longer",
+    "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+    "source": "Ars Technica",
+    "date": "2026-12-28T17:05:07.000Z",
+    "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains."
+  },
+  {
+    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+    "source": "TechCrunch",
+    "date": "2026-12-28T16:00:00.000Z",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, alon"
+  },
+  {
+    "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+    "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "source": "The Verge",
+    "date": "2026-12-28T15:46:39.000Z",
+    "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Na"
+  },
+  {
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "source": "The Verge",
+    "date": "2026-12-28T15:13:10.000Z",
+    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on S"
+  },
+  {
+    "title": "Big scientific publisher down for five days due to cybersecurity incident",
+    "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+    "source": "Ars Technica",
+    "date": "2026-12-28T15:13:05.000Z",
+    "summary": "So far, no details on what's gone wrong, or schedule for restoring access."
+  },
+  {
+    "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+    "source": "TechCrunch",
+    "date": "2026-12-28T15:00:00.000Z",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along wit"
+  },
+  {
+    "title": "Energy storage had a big 2026. Its future looks even brighter.",
+    "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+    "source": "TechCrunch",
+    "date": "2026-12-28T14:04:00.000Z",
+    "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further."
+  },
+  {
+    "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+    "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+    "source": "Ars Technica",
+    "date": "2026-12-28T14:00:34.000Z",
+    "summary": "Awareness of predators seems to spread like a contagion through gaze networks."
+  },
+  {
+    "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+    "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+    "source": "The Verge",
+    "date": "2026-12-28T14:00:00.000Z",
+    "summary": "The Echo Show 16 is now more tablet than smart display. Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep "
+  },
+  {
+    "title": "2026 was the year that AI changed security forever",
+    "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "source": "Ars Technica",
+    "date": "2026-12-28T13:00:38.000Z",
+    "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
+  },
+  {
+    "title": "I’m ready to hand my inbox over to AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "source": "The Verge",
+    "date": "2026-12-28T13:00:00.000Z",
+    "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come "
+  },
+  {
+    "title": "The year AI broke our faith in the written world",
+    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "source": "The Verge",
+    "date": "2026-12-28T12:30:00.000Z",
+    "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose"
+  },
+  {
+    "title": "TV Technica: Our picks for best 2026 shows",
+    "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+    "source": "Ars Technica",
+    "date": "2026-12-28T12:00:05.000Z",
+    "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection."
+  },
+  {
+    "title": "The Pixel Tag is almost the best Android tracker around",
+    "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+    "source": "The Verge",
+    "date": "2026-12-28T12:00:00.000Z",
+    "summary": "The Pixel Tag is pretty, sleek, and only available in gray. Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years af"
+  },
+  {
+    "title": "The AI race to where?",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "source": "The Verge",
+    "date": "2026-12-28T12:00:00.000Z",
+    "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending ex"
+  },
+  {
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
     "source": "TechCrunch",
     "date": "2026-12-27T22:15:00.000Z",
     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
-  },
-  {
-    "title": "Tired of doomscrolling? Try these apps instead",
-    "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-    "source": "TechCrunch",
-    "date": "2026-12-27T22:00:00.000Z",
-    "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive."
-  },
-  {
-    "title": "Elizabeth Holmes has a new legal team",
-    "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-    "source": "TechCrunch",
-    "date": "2026-12-27T20:46:37.000Z",
-    "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel."
-  },
-  {
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "source": "TechCrunch",
-    "date": "2026-12-27T19:32:22.000Z",
-    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
-  },
-  {
-    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-    "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-    "source": "TechCrunch",
-    "date": "2026-12-27T17:18:49.000Z",
-    "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\""
-  },
-  {
-    "title": "Asia-Pacific ends 2026 on high cyber alert",
-    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "source": "TechCrunch",
-    "date": "2026-12-27T17:00:00.000Z",
-    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
-  },
-  {
-    "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-    "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-    "source": "TechCrunch",
-    "date": "2026-12-27T16:00:00.000Z",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with"
-  },
-  {
-    "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-    "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-    "source": "TechCrunch",
-    "date": "2026-12-27T15:00:00.000Z",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what"
   },
   {
     "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
@@ -70,55 +189,6 @@
     "summary": "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China. | Photo: VCG via Getty Images Few peopl"
   },
   {
-    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "source": "TechCrunch",
-    "date": "2026-12-26T21:30:32.000Z",
-    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e"
-  },
-  {
-    "title": "It’s a tough time for influencers",
-    "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-    "source": "TechCrunch",
-    "date": "2026-12-26T20:56:38.000Z",
-    "summary": "There’s been a sharp downturn in the financial prospects for most influencers."
-  },
-  {
-    "title": "One company says Congress just gave it a green light for deep-sea mining",
-    "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-    "source": "The Verge",
-    "date": "2026-12-26T13:00:00.000Z",
-    "summary": "President Donald Trump holds a gold replica of a deep-sea nodule during an American mining industry roundtable at the State Department on August 7th, 2026. | Photo: Getty Images The Trump administrati"
-  },
-  {
-    "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-    "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-    "source": "The Verge",
-    "date": "2026-12-26T12:00:00.000Z",
-    "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before"
-  },
-  {
-    "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-    "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-    "source": "The Verge",
-    "date": "2026-12-25T13:00:00.000Z",
-    "summary": "A different kind of Negroni. I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the"
-  },
-  {
-    "title": "Jensen Huang and the dark side of the founder myth",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-    "source": "The Verge",
-    "date": "2026-12-25T12:00:00.000Z",
-    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted"
-  },
-  {
-    "title": "Volkswagen is the canary in China’s automotive coal mine",
-    "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-    "source": "The Verge",
-    "date": "2026-12-25T12:00:00.000Z",
-    "summary": "A VW ID. Polo electric automobile and a VW ID. Cross electric automobile inside an Autostadt Delivery Tower at the Volkswagen AG headquarters in Wolfsburg, Germany, on Friday, November 27th. | Photo: "
-  },
-  {
     "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
     "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
     "source": "Ars Technica",
@@ -133,80 +203,10 @@
     "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs"
   },
   {
-    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-    "source": "The Verge",
-    "date": "2026-12-24T18:00:00.000Z",
-    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic opera"
-  },
-  {
-    "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-    "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-    "source": "The Verge",
-    "date": "2026-12-24T15:30:00.000Z",
-    "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particular"
-  },
-  {
     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
     "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
     "source": "Ars Technica",
     "date": "2026-12-24T15:00:23.000Z",
     "summary": "Watching Earth from spacecraft to understand what living planets look like."
-  },
-  {
-    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "source": "The Verge",
-    "date": "2026-12-24T13:08:03.000Z",
-    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on"
-  },
-  {
-    "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-    "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-    "source": "Ars Technica",
-    "date": "2026-12-24T13:00:41.000Z",
-    "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
-  },
-  {
-    "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-    "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-    "source": "Ars Technica",
-    "date": "2026-12-24T12:00:10.000Z",
-    "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026."
-  },
-  {
-    "title": "In Memoriam: Our top 12 Clint Eastwood films",
-    "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-    "source": "Ars Technica",
-    "date": "2026-12-23T23:10:59.000Z",
-    "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies."
-  },
-  {
-    "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-    "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-    "source": "Ars Technica",
-    "date": "2026-12-23T21:00:50.000Z",
-    "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications."
-  },
-  {
-    "title": "One of the most intricate planetary missions ever stung by its own complexity",
-    "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-    "source": "Ars Technica",
-    "date": "2026-12-23T19:00:10.000Z",
-    "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return."
-  },
-  {
-    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-    "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-    "source": "Ars Technica",
-    "date": "2026-12-23T18:30:32.000Z",
-    "summary": "Without good prompts, AI writes too many words too quickly."
-  },
-  {
-    "title": "Hundreds of papers include randomly generated data",
-    "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-    "source": "Ars Technica",
-    "date": "2026-12-23T17:50:51.000Z",
-    "summary": "Only a subset of cases present the random data as genuine, though."
   }
 ]
